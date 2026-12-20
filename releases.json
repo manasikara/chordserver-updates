@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "releases": {
+    "darwin": {
+      "version": "1.0.0",
+      "build": 1,
+      "notes": "First CHORDSERVER 1.0.0 release with VST3 and CLAP."
+    },
+    "win32": null
+  }
+}
