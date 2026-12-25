@@ -2,10 +2,14 @@
   "schemaVersion": 1,
   "releases": {
     "darwin": {
-      "version": "1.0.0",
-      "build": 1,
-      "notes": "First CHORDSERVER 1.0.0 release with VST3 and CLAP."
+      "version": "1.1.0",
+      "build": 7,
+      "notes": "Fixed a timing issue in Bitwig Studio that could cut off the first chord when a loop restarted or interrupt a STRUM before all notes played. Chords held by the sustain pedal now release at the loop boundary so the next chord plays in full. Existing projects keep their saved settings."
     },
-    "win32": null
+    "win32": {
+      "version": "1.1.0",
+      "build": 6,
+      "notes": "Fixed an issue that could cut off the first chord when a DAW loop restarted. In Bitwig Studio, this could leave the instrument silent until the next chord, especially with STRUM enabled. Existing projects keep their saved settings."
+    }
   }
 }
