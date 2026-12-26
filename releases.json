@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "1.1.0",
-      "build": 8,
-      "notes": "Lower DIM to light the inside edges of the displays. Instructions and Chord Study now dim together, even when you open them after changing DIM. You can find the installed version and build below the CHORDSERVER logo, even offline."
+      "build": 9,
+      "notes": "Explore PALE WOODS, a new bank with 20 titles. Switch between CHORD, PROGRESSION and SEQUENCE to hear three takes on each title. Try Dark Water in SEQUENCE with NATURAL and key C. Play adjacent keys from C3 to hear the low C hold steady. DIM now follows the curved wooden sides without darkening the edges of the sheet music or the rails."
     },
     "win32": {
       "version": "1.1.0",
-      "build": 7,
-      "notes": "Improved loop playback in Bitwig Studio so the first chord and its STRUM play through when the loop restarts. Chords held by the sustain pedal now release at the loop boundary. Turn down DIM to see soft lighting along the display edges. Instructions now dim with the other music stand. The installed version and build appear below the CHORDSERVER logo."
+      "build": 8,
+      "notes": "Explore PALE WOODS, a new bank with 20 titles linked across CHORD, PROGRESSION and SEQUENCE. Try Dark Water in SEQUENCE with NATURAL to hear the bass hold steady as the chords change. DIM now follows the curved wooden sides without casting dark strips across the music stands."
     }
   }
 }
