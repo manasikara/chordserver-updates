@@ -8,8 +8,8 @@
     },
     "win32": {
       "version": "1.1.0",
-      "build": 8,
-      "notes": "Explore PALE WOODS, a new bank with 20 titles linked across CHORD, PROGRESSION and SEQUENCE. Try Dark Water in SEQUENCE with NATURAL to hear the bass hold steady as the chords change. DIM now follows the curved wooden sides without casting dark strips across the music stands."
+      "build": 9,
+      "notes": "Choose from four keyboard layouts in PROGRESSION and SEQUENCE. TRUE SCALE places chords on their written roots. A dash marks a silent key. ROOT plays a chord on every key and keeps the pressed note at the bottom, even with voice leading. Try Lo-Fi / Room Tone in SEQUENCE with KEY set to C. In ROOT, A2 plays Am7. Your manual assignments still take priority."
     }
   }
 }
