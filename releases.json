@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "1.1.0",
-      "build": 9,
-      "notes": "Explore PALE WOODS, a new bank with 20 titles. Switch between CHORD, PROGRESSION and SEQUENCE to hear three takes on each title. Try Dark Water in SEQUENCE with NATURAL and key C. Play adjacent keys from C3 to hear the low C hold steady. DIM now follows the curved wooden sides without darkening the edges of the sheet music or the rails."
+      "build": 10,
+      "notes": "Build a performance with three independent ARP lanes. Choose voices for each step, combine patterns from the Motion Library and chain up to eight sections. Extract a groove from MIDI or drag a multitrack performance into your DAW. Use TAP to set an internal tempo for ARP and Bass Follower. Right-click a chord and choose Send to library to add, replace, reorder or remove chords without closing the menu."
     },
     "win32": {
       "version": "1.1.0",
-      "build": 9,
-      "notes": "Choose from four keyboard layouts in PROGRESSION and SEQUENCE. TRUE SCALE places chords on their written roots. A dash marks a silent key. ROOT plays a chord on every key and keeps the pressed note at the bottom, even with voice leading. Try Lo-Fi / Room Tone in SEQUENCE with KEY set to C. In ROOT, A2 plays Am7. Your manual assignments still take priority."
+      "build": 10,
+      "notes": "Build a performance with three independent ARP lanes. Choose voices for each step, combine patterns from the Motion Library and chain up to eight sections. Extract a groove from MIDI or drag a multitrack performance into your DAW. Use TAP to set an internal tempo for ARP and Bass Follower. Right-click a chord and choose Send to library to add, replace, reorder or remove chords without closing the menu."
     }
   }
 }
