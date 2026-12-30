@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "1.1.0",
-      "build": 10,
-      "notes": "Build a performance with three independent ARP lanes. Choose voices for each step, combine patterns from the Motion Library and chain up to eight sections. Extract a groove from MIDI or drag a multitrack performance into your DAW. Use TAP to set an internal tempo for ARP and Bass Follower. Right-click a chord and choose Send to library to add, replace, reorder or remove chords without closing the menu."
+      "build": 11,
+      "notes": "Choose FORWARD, MIX or BACKWARD beside the STRUM wheel to play low to high, alternate strokes or play high to low. Older projects keep their original direction until you select a new one."
     },
     "win32": {
       "version": "1.1.0",
-      "build": 10,
-      "notes": "Build a performance with three independent ARP lanes. Choose voices for each step, combine patterns from the Motion Library and chain up to eight sections. Extract a groove from MIDI or drag a multitrack performance into your DAW. Use TAP to set an internal tempo for ARP and Bass Follower. Right-click a chord and choose Send to library to add, replace, reorder or remove chords without closing the menu."
+      "build": 11,
+      "notes": "Choose FORWARD, MIX or BACKWARD beside the STRUM wheel to play low to high, alternate strokes or play high to low. Older projects keep their original direction until you select a new one."
     }
   }
 }
