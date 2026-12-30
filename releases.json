@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "1.1.0",
-      "build": 11,
-      "notes": "Choose FORWARD, MIX or BACKWARD beside the STRUM wheel to play low to high, alternate strokes or play high to low. Older projects keep their original direction until you select a new one."
+      "build": 14,
+      "notes": "In POLY + SOLO, try MELODIC with MIDI RANGE set to 24-59 for smoother bass movement between chords. Choose 24-71 for more room, set your own limits with CUSTOM or use FULL to copy the exact chord pitches. Existing projects keep their original sound with LINKED and COMPACT."
     },
     "win32": {
       "version": "1.1.0",
-      "build": 11,
-      "notes": "Choose FORWARD, MIX or BACKWARD beside the STRUM wheel to play low to high, alternate strokes or play high to low. Older projects keep their original direction until you select a new one."
+      "build": 14,
+      "notes": "In POLY + SOLO, try MELODIC with MIDI RANGE set to 24-59 for smoother bass movement between chords. Choose 24-71 for more room, set your own limits with CUSTOM or use FULL to copy the exact chord pitches. Existing projects keep their original sound with LINKED and COMPACT."
     }
   }
 }
