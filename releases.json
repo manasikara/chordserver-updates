@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "1.1.0",
-      "build": 14,
-      "notes": "In POLY + SOLO, try MELODIC with MIDI RANGE set to 24-59 for smoother bass movement between chords. Choose 24-71 for more room, set your own limits with CUSTOM or use FULL to copy the exact chord pitches. Existing projects keep their original sound with LINKED and COMPACT."
+      "build": 15,
+      "notes": "In BASS FOLLOWER, use FOLLOW PITCH to play 1, 2 or 3 octaves below the chord root. OFF keeps your original range. The circular arrow above BUILDER restores this instance to factory settings after confirmation. Saved presets are kept. CHORDSERVER now checks for updates every four hours while the editor is open."
     },
     "win32": {
       "version": "1.1.0",
-      "build": 14,
-      "notes": "In POLY + SOLO, try MELODIC with MIDI RANGE set to 24-59 for smoother bass movement between chords. Choose 24-71 for more room, set your own limits with CUSTOM or use FULL to copy the exact chord pitches. Existing projects keep their original sound with LINKED and COMPACT."
+      "build": 15,
+      "notes": "In BASS FOLLOWER, use FOLLOW PITCH to play 1, 2 or 3 octaves below the chord root. OFF keeps your original range. The circular arrow above BUILDER restores this instance to factory settings after confirmation. Saved presets are kept. CHORDSERVER now checks for updates every four hours while the editor is open."
     }
   }
 }
